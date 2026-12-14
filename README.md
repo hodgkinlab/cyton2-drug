@@ -5,6 +5,8 @@ $\text{OT-I/Bcl2l11}^{-/-} \text{ CD8}^+$ T cells were stimulated with the follo
 - Dexamethasone (Dex)
 - Cyclosporine A (CsA)
 
+Link to the paper: https://doi.org/10.1016/j.cels.2026.101811
+
 # File Structure
 ```bash
 root
